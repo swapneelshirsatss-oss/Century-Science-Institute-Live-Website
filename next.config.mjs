@@ -41,22 +41,11 @@ const nextConfig = {
   },
   // Basic security headers for every page (none were sent by default).
   async headers() {
-    return [{
-      source: "/:path*",
-      headers: [
-        { key: "Strict-Transport-Security", value: "max-age=31536000" },
-        { key: "X-Content-Type-Options", value: "nosniff" },
-        { key: "X-Frame-Options", value: "SAMEORIGIN" },
-        { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-        { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
-      ],
-    }];
-  },
-  async headers() {
     return [
       {
         source: "/(.*)",
         headers: [
+          { key: "Strict-Transport-Security", value: "max-age=31536000" },
           { key: "X-Content-Type-Options", value: "nosniff" },
           { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
           { key: "X-Frame-Options", value: "SAMEORIGIN" },

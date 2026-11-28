@@ -27,12 +27,13 @@ const pages = [
   ["/blog/", 0.6, "weekly"],
   ["/jee-main-2026-registration-updates/", 0.6, "monthly"],
   ["/mht-cet-coaching-classes-in-nagpur-crack-cet-2025-with-csi/", 0.6, "monthly"],
+  ["/privacy-terms/", 0.2, "yearly", "2026-11-28"],
 ];
 
 export default function sitemap() {
-  return pages.map(([path, priority, changeFrequency]) => ({
+  return pages.map(([path, priority, changeFrequency, date = LAUNCH]) => ({
     url: `${BASE}${path}`,
-    lastModified: new Date(LAUNCH),
+    lastModified: new Date(date),
     changeFrequency,
     priority,
   }));

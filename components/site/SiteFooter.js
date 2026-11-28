@@ -31,6 +31,7 @@ export default function SiteFooter() {
               <li><Link href="/gallery/">Gallery</Link></li>
               <li><Link href="/blog/">Blog</Link></li>
               <li><Link href="/coaching/">All courses</Link></li>
+              <li><Link href="/privacy-terms/">Privacy &amp; terms</Link></li>
             </ul>
           </div>
           <div>

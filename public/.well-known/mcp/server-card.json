@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "century-science-institute",
+    "title": "Century Science Institute",
+    "version": "1.0.0"
+  },
+  "description": "Read-only facts and a WhatsApp admission enquiry link for Century Science Institute, JEE / NEET / MHT-CET coaching in Nagpur.",
+  "documentationUrl": "https://centuryscienceinstitute.in/llms.txt",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://centuryscienceinstitute.in/mcp/"
+  },
+  "capabilities": {
+    "tools": { "listChanged": false }
+  },
+  "authentication": { "required": false },
+  "tools": [
+    { "name": "get_institute_info", "description": "Address, phones, hours, courses, director, verified results and admission process (official llms.txt)." },
+    { "name": "get_enquiry_link", "description": "WhatsApp link with an admission enquiry typed in. Does not send anything." }
+  ]
+}

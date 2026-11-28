@@ -6,6 +6,7 @@ import SiteFooter from "@/components/site/SiteFooter";
 import MobileDock from "@/components/site/MobileDock";
 import EnquiryModal from "@/components/site/EnquiryModal";
 import MotionLayer from "@/components/site/MotionLayer";
+import WebMcpTools from "@/components/site/WebMcpTools";
 
 export default function ClientLayout({ children }) {
   const [modalOpen, setModalOpen] = useState(false);
@@ -26,6 +27,7 @@ export default function ClientLayout({ children }) {
       <MobileDock onOpenAdmission={open} />
       <EnquiryModal isOpen={modalOpen} onClose={close} />
       <MotionLayer />
+      <WebMcpTools />
     </>
   );
 }
